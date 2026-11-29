@@ -19,7 +19,7 @@ The lab collaborates with clinical and experimental biology groups, with groups 
 
 ## Affiliations
 
-- [Institute for Computational Biomedicine](https://www.medizinische-fakultaet-hd.uni-heidelberg.de/organisation/institute/institute-for-computational-biomedicine): Medical Faculty, Heidelberg University and Heidelberg University Hospital
+- [Institute for Computational Biomedicine](https://www.medizinische-fakultaet-hd.uni-heidelberg.de/organisation/institute/institute-for-computational-biomedicine): Faculty of Medicine Heidelberg, Heidelberg University, and Heidelberg University Hospital
 - [Translational Spatial Profiling Center (TSPC)](https://www.tspc-hd.com): Jovan Tanevski heads the Computational Platform
 - [ELLIS (European Laboratory for Learning and Intelligent Systems)](https://ellis.eu/): member
 - [Interdisciplinary Center for Scientific Computing (IWR)](https://www.iwr.uni-heidelberg.de/en), Heidelberg University: member
@@ -71,8 +71,13 @@ Full publication list, including latest preprints: https://www.tanevskilab.org/#
 
 ### Interns
 
-- Arian Mohammadi (MSc Molecular Biotechnology, Heidelberg University)
 - İlayda Ezo Özcan (MSc Molecular Biosciences, Heidelberg University)
+- Christos Nousias (MSc Molecular Biosciences, Heidelberg University)
+
+### Alumni
+
+- Dimitrios Koumadorakis (EMBO Scientific Exchange Researcher, 2025)
+- Arian Mohammadi (Intern, 2026)
 
 ## Positions
 
@@ -87,7 +92,7 @@ Supported by the Bruno und Helene Jöster Stiftung, the [Carl Zeiss Stiftung](ht
 ## Contact
 
 - Email: contact@tanevskilab.org
-- Address: Institute for Computational Biomedicine, Medical Faculty, Heidelberg University and Heidelberg University Hospital, Im Neuenheimer Feld 130.3, 69120 Heidelberg, Germany
+- Address: Institute for Computational Biomedicine, Faculty of Medicine Heidelberg, Heidelberg University, Im Neuenheimer Feld 130.3, 69120 Heidelberg, Germany
 - GitHub: https://github.com/tanevskilab
 - Google Scholar: https://scholar.google.com/citations?user=F47ynYgAAAAJ
 - ORCID: https://orcid.org/0000-0001-7177-1003

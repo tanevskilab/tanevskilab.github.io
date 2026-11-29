@@ -250,14 +250,40 @@ address {
 	opacity: 1;
 }
 
-.interns-list {
+.people-list {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
-	gap: 1rem 3rem;
+	gap: 1.5rem 2rem;
 }
 
-.interns-list p {
+.people-list p {
+	flex: 0 0 22rem;
+	max-width: 100%;
 	margin: 0;
 	text-align: center;
+}
+
+details.boxin > summary {
+	cursor: pointer;
+	list-style: none;
+}
+
+details.boxin > summary::-webkit-details-marker {
+	display: none;
+}
+
+details.boxin > summary::after {
+	content: "\25B8";
+	display: inline-block;
+	margin-left: 0.5rem;
+	transition: transform 0.2s ease;
+}
+
+details.boxin[open] > summary {
+	margin-bottom: 2.5rem;
+}
+
+details.boxin[open] > summary::after {
+	transform: rotate(90deg);
 }
